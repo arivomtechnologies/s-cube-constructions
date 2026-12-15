@@ -86,7 +86,7 @@ function Header() {
         <nav aria-label="Main navigation" className="hidden items-center gap-5 lg:flex xl:gap-8">
           {nav.map(item => <a key={item.id} href={`#${item.id}`} aria-current={current === item.id ? 'location' : undefined} className={`relative inline-flex min-h-12 items-center text-sm font-medium hover:text-[#e8c874] ${current === item.id ? 'text-[#e8c874] after:absolute after:inset-x-0 after:bottom-1 after:h-px after:bg-gold' : ''}`}>{item.label}</a>)}
         </nav>
-        <a href="#contact" className={`${goldButton} hidden lg:inline-flex`}>Get a Quote <ArrowUpRight size={17} /></a>
+        <a href="#contact" className={`${goldButton} max-lg:hidden`}>Get a Quote <ArrowUpRight size={17} /></a>
         <button id="menu-toggle" type="button" aria-expanded={menu} aria-controls="mobile-menu" aria-label={menu ? 'Close menu' : 'Open menu'} onClick={() => setMenu(!menu)} className={`${iconButton} border-white/35 hover:bg-forest lg:hidden`}>{menu ? <X size={22} /> : <Menu size={22} />}</button>
       </motion.div>
       <nav id="mobile-menu" aria-label="Mobile navigation" hidden={!menu} className={`absolute inset-x-0 ${compactNav ? 'top-16' : 'top-full'} border-t border-white/15 bg-night shadow-xl lg:hidden`}>
@@ -367,7 +367,7 @@ function Projects() {
       {!reduced && <Reveal delay={.1}><button type="button" onClick={() => setPaused(!paused)} className={`${button} border border-white/45 hover:bg-emerald`} aria-pressed={paused}>{paused ? <Play size={17} /> : <Pause size={17} />}{paused ? 'Resume motion' : 'Pause motion'}</button></Reveal>}
     </div>
     <div ref={gallery} className="grid gap-4">
-      {[projects.slice(0, 4), projects.slice(4)].map((row, i) => <div key={i} data-lenis-prevent-horizontal className="overflow-x-auto overscroll-x-contain [scrollbar-width:none]">
+      {[projects.slice(0, 4), projects.slice(4)].map((row, i) => <div key={i} data-lenis-prevent-horizontal className="min-w-0 overflow-x-auto overscroll-x-contain [scrollbar-width:none]">
         <div className={`flex w-max ${ready && !reduced ? 'animate-projects focus-within:[animation-play-state:paused] hover:[animation-play-state:paused]' : ''} ${i ? '[animation-direction:reverse]' : ''} ${paused || selected !== null ? '[animation-play-state:paused]' : ''}`}>
           <div className="flex gap-4 px-2 py-1">{row.map(item => card(item))}</div>
           {!reduced && <div className="flex gap-4 px-2 py-1" aria-hidden="true">{row.map(item => card(item, true))}</div>}

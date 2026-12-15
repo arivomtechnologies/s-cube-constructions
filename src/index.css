@@ -24,10 +24,12 @@
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
     scroll-behavior: smooth;
+    overflow-x: clip;
   }
 
   body {
     @apply bg-cream font-sans text-ink;
+    overflow-x: clip;
   }
 
   html.lenis {
