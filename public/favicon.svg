@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="14" fill="#0B3D2E" />
+  <rect x="2" y="2" width="60" height="60" rx="12" stroke="#C9A24B" stroke-opacity="0.55" stroke-width="2" />
+  <!-- Geometric roof mark -->
+  <path d="M14 26L32 12L32 21L21 29.5L14 26Z" fill="#3DDC63" />
+  <path d="M50 26L32 12L32 21L43 29.5L50 26Z" fill="#C9A24B" />
+  <!-- Bold geometric S monogram -->
+  <path
+    d="M41.5 32.5H24.5C21.46 32.5 19 34.96 19 38C19 41.04 21.46 43.5 24.5 43.5H39.5C41.43 43.5 43 45.07 43 47C43 48.93 41.43 50.5 39.5 50.5H20.5"
+    stroke="#F8F5EC"
+    stroke-width="5.5"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>
