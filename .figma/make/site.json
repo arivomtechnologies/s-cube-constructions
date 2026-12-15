@@ -1,1 +1,11 @@
-{}
+{
+  "title": "S Cube Constructions | Strong, Style, Service",
+  "description": "S Cube Constructions — residential construction, interiors and renovation in Tamil Nadu.",
+  "language": "en",
+  "icons": {
+    "icon": "/favicon.png"
+  },
+  "openGraph": {
+    "image": "https://arivomtechnologies.github.io/s-cube-constructions/media/villa.jpg"
+  }
+}
